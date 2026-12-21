@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+
+  <title>Jorst — Desarrollo Web y Sistemas a Medida | Lima, Perú</title>
+  <meta name="description" content="Portafolio y servicios de Jorst, desarrollador web freelance en Lima, Perú. Landing pages, webs empresariales y sistemas a medida enfocados en generar clientes.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Jorst — Desarrollo Web y Sistemas a Medida">
+  <meta property="og:description" content="Sitios web rápidos, modernos y diseñados para convertir visitas en clientes reales. Lima, Perú.">
+
+  <!-- Favicon SVG inline (rayo esmeralda) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Cpath d='M36 10L16 36h14l-4 18 22-28H34l2-16z' fill='%2310b981'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Inter (400-700) y JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <!-- Enlace para saltar al contenido principal (accesibilidad teclado) -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- =====================================================================
+       1. NAVEGACIÓN FIJA
+       ===================================================================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" aria-label="Jorst — Ir al inicio">
+        J<span class="header__logo-accent">orst</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav__list" id="nav-menu">
+          <li class="nav__item">
+            <a href="#servicios" class="nav__link">Servicios</a>
+          </li>
+          <li class="nav__item">
+            <a href="#proyectos" class="nav__link">Proyectos</a>
+          </li>
+          <li class="nav__item">
+            <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+          </li>
+          <li class="nav__item">
+            <a href="#faq" class="nav__link">FAQ</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacto" class="nav__link nav__link--cta">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- ===================================================================
+         2. HERO (FONDO OSCURO #0A0A0A + DEGRADADO ESMERALDA SUTIL)
+         =================================================================== -->
+    <section class="hero section--dark" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__badge reveal">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          <span>Disponible para proyectos</span>
+        </div>
+
+        <h1 class="hero__title reveal" id="hero-title">
+          Construyo sitios web<br>
+          <span class="hero__title-accent">que generan clientes</span>
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          Ayudo a negocios locales y empresas en Lima y todo el Perú a tener una presencia
+          digital rápida, confiable y pensada para convertir visitas en mensajes por WhatsApp.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a
+            href="https://wa.me/51969308641?text=Hola%20Jorst%2C%20me%20interesa%20crear%20un%20sitio%20web%20para%20mi%20negocio."
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            Hablemos por WhatsApp
+          </a>
+
+          <a href="#proyectos" class="btn btn--ghost-dark">
+            Ver proyectos
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SERVICIOS (FONDO CLARO #F8FAFC — CONTRASTE Y AIRE VISUAL)
+         =================================================================== -->
+    <section class="section section--subtle services" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">// Soluciones a medida</span>
+          <h2 class="section__title" id="services-title">Servicios diseñados para hacer crecer tu negocio</h2>
+          <p class="section__description">
+            Elige el paquete que mejor se adapte a tu etapa actual. Todos incluyen diseño responsivo,
+            velocidad optimizada y contacto directo por WhatsApp.
+          </p>
+        </header>
+
+        <div class="services__grid">
+          <!-- Servicio 1: Landing Page -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__badge">Ideal para campañas</span>
+              <h3 class="service-card__title">Landing Page</h3>
+              <p class="service-card__desc">
+                Una página enfocada 100% en presentar tu oferta principal y convertir visitantes en consultas reales.
+              </p>
+            </div>
+
+            <ul class="service-card__features" aria-label="Qué incluye Landing Page">
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Diseño personalizado 100% adaptado a celular</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Botones directos a WhatsApp con mensaje prellenado</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Optimización de velocidad (&lt;1.5s) y SEO básico</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Certificado SSL y configuración de dominio</span>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/51969308641?text=Hola%20Jorst%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20Landing%20Page."
+              class="btn btn--outline-light service-card__cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Cotizar por WhatsApp
+            </a>
+          </article>
+
+          <!-- Servicio 2: Web Empresarial (Destacado) -->
+          <article class="service-card service-card--featured reveal">
+            <div class="service-card__top">
+              <span class="service-card__badge service-card__badge--accent">Más solicitado</span>
+              <h3 class="service-card__title">Web Empresarial</h3>
+              <p class="service-card__desc">
+                Sitio multipágina completo para proyectar autoridad, mostrar tus servicios y posicionarte en Google.
+              </p>
+            </div>
+
+            <ul class="service-card__features" aria-label="Qué incluye Web Empresarial">
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Hasta 5 secciones o páginas (Inicio, Servicios, Nosotros, FAQ, Contacto)</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>SEO local estructurado para búsquedas en tu ciudad</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Formularios de cotización, mapa y WhatsApp integrado</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Google Analytics y capacitación para actualizaciones</span>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/51969308641?text=Hola%20Jorst%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20Web%20Empresarial."
+              class="btn btn--primary service-card__cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Solicitar este servicio
+            </a>
+          </article>
+
+          <!-- Servicio 3: Tienda Online / Sistema a Medida -->
+          <article class="service-card reveal">
+            <div class="service-card__top">
+              <span class="service-card__badge">Escalabilidad</span>
+              <h3 class="service-card__title">Tienda Online / Sistema a Medida</h3>
+              <p class="service-card__desc">
+                Plataformas con catálogo autoadministrable, reservas o flujos de negocio hechos a tu medida.
+              </p>
+            </div>
+
+            <ul class="service-card__features" aria-label="Qué incluye Tienda Online o Sistema a Medida">
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Catálogo con filtros, carrito o pedidos directo a WhatsApp</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Pasarelas de pago (Culqi, Mercado Pago, Niubiz) o reservas</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Panel administrativo simple para gestionar productos o citas</span>
+              </li>
+              <li class="service-card__feature">
+                <svg class="service-card__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Soporte técnico prioritario post-lanzamiento</span>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/51969308641?text=Hola%20Jorst%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20Tienda%20Online%20o%20Sistema%20a%20Medida."
+              class="btn btn--outline-light service-card__cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Cotizar por WhatsApp
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PROYECTOS (FONDO OSCURO #0A0A0A + DEGRADADO ESMERALDA SUTIL)
+         =================================================================== -->
+    <section class="section section--dark projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">// Portafolio seleccionado</span>
+          <h2 class="section__title" id="projects-title">Proyectos recientes</h2>
+          <p class="section__description">
+            Sitios diseñados a medida para negocios locales, enfocados en velocidad, claridad y conversión.
+          </p>
+        </header>
+
+        <div class="projects__grid">
+          <!-- Proyecto 1: Restaurante El Sabor -->
+          <article class="project-card reveal">
+            <div class="mockup mockup--restaurant" aria-hidden="true">
+              <div class="mockup__bar">
+                <span class="mockup__dot"></span>
+                <span class="mockup__dot"></span>
+                <span class="mockup__dot"></span>
+                <span class="mockup__url">elsabor.pe</span>
+              </div>
+              <div class="mockup__body">
+                <div class="mockup__hero-mini">
+                  <span class="mockup__pill">Carta Digital</span>
+                  <div class="mockup__heading-line"></div>
+                  <div class="mockup__sub-line"></div>
+                </div>
+                <div class="mockup__menu-grid">
+                  <div class="mockup__menu-item">
+                    <span class="mockup__dish-dot"></span>
+                    <span class="mockup__line mockup__line--short"></span>
+                  </div>
+                  <div class="mockup__menu-item">
+                    <span class="mockup__dish-dot"></span>
+                    <span class="mockup__line mockup__line--short"></span>
+                  </div>
+                  <div class="mockup__menu-item">
+                    <span class="mockup__dish-dot"></span>
+                    <span class="mockup__line mockup__line--short"></span>
+                  </div>
+                </div>
+                <div class="mockup__cta-bar">Reservar mesa</div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <span class="project-card__tag">Restaurante</span>
+              <h3 class="project-card__title">Restaurante El Sabor</h3>
+              <p class="project-card__desc">
+                Menú interactivo por categorías, sistema ágil de reservas por mesa y optimización SEO local para atraer comensales.
+              </p>
+              <ul class="project-card__tech" aria-label="Tecnologías utilizadas">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS Grid</li>
+                <li class="tech-tag">Vanilla JS</li>
+                <li class="tech-tag">SEO Local</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: Clínica Dental Sonrisa -->
+          <article class="project-card reveal">
+            <div class="mockup mockup--dental" aria-hidden="true">
+              <div class="mockup__bar">
+                <span class="mockup__dot"></span>
+                <span class="mockup__dot"></span>
+                <span class="mockup__dot"></span>
+                <span class="mockup__url">clinicasonrisa.pe</span>
+              </div>
+              <div class="mockup__body">
+                <div class="mockup__status-row">
+                  <span class="mockup__speed-badge">⚡ &lt;1.5s carga</span>
+                  <span class="mockup__stars">★★★★★</span>
+                </div>
+                <div class="mockup__calendar">
+                  <div class="mockup__cal-header">Agenda tu cita</div>
+                  <div class="mockup__cal-slots">
+                    <span class="mockup__slot">09:00</span>
+                    <span class="mockup__slot mockup__slot--active">11:30</span>
+                    <span class="mockup__slot">16:00</span>
+                  </div>
+                </div>
+                <div class="mockup__testimonial">
+                  <span class="mockup__avatar"></span>
+                  <div class="mockup__lines">
+                    <span class="mockup__line"></span>
+                    <span class="mockup__line mockup__line--short"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <span class="project-card__tag">Salud</span>
+              <h3 class="project-card__title">Clínica Dental Sonrisa</h3>
+              <p class="project-card__desc">
+                Agendamiento de citas en dos pasos, sección de testimonios verificados y arquitectura ligera con carga menor a 1.5s.
+              </p>
+              <ul class="project-card__tech" aria-label="Tecnologías utilizadas">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS3</li>
+                <li class="tech-tag">JavaScript</li>
+                <li class="tech-tag">&lt;1.5s Carga</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Inmobiliaria Horizonte -->
+          <article class="project-card reveal">
+            <div class="mockup mockup--realestate" aria-hidden="true">
+              <div class="mockup__bar">
+                <span class="mockup__dot"></span>
+                <span class="mockup__dot"></span>
+                <span class="mockup__dot"></span>
+                <span class="mockup__url">horizonte.pe</span>
+              </div>
+              <div class="mockup__body">
+                <div class="mockup__filters">
+                  <span class="mockup__filter mockup__filter--active">Todos</span>
+                  <span class="mockup__filter">Depas</span>
+                  <span class="mockup__filter">Casas</span>
+                </div>
+                <div class="mockup__prop-list">
+                  <div class="mockup__prop-card">
+                    <div class="mockup__prop-thumb"></div>
+                    <div class="mockup__prop-info">
+                      <span class="mockup__line"></span>
+                      <span class="mockup__price">S/ 420k</span>
+                    </div>
+                  </div>
+                  <div class="mockup__prop-card">
+                    <div class="mockup__prop-thumb"></div>
+                    <div class="mockup__prop-info">
+                      <span class="mockup__line"></span>
+                      <span class="mockup__price">S/ 680k</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mockup__wa-pill">Consultar por WhatsApp</div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <span class="project-card__tag">Inmobiliaria</span>
+              <h3 class="project-card__title">Inmobiliaria Horizonte</h3>
+              <p class="project-card__desc">
+                Catálogo de propiedades con filtros instantáneos por distrito y presupuesto, conectado directo al WhatsApp del asesor.
+              </p>
+              <ul class="project-card__tech" aria-label="Tecnologías utilizadas">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS3</li>
+                <li class="tech-tag">Filtros JS</li>
+                <li class="tech-tag">WhatsApp API</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. SOBRE MÍ (FONDO BLANCO #FFFFFF)
+         =================================================================== -->
+    <section class="section section--light about" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">// Sobre mí</span>
+          <h2 class="section__title" id="about-title">Diseño claro, código rápido y foco en resultados</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__story reveal">
+            <p class="about__paragraph">
+              Soy Jorst, desarrollador web freelance basado en Lima, Perú. Me dedico a crear
+              páginas web y sistemas a medida para negocios locales —desde restaurantes y clínicas
+              hasta estudios profesionales e inmobiliarias— que necesitan verse confiables y
+              conseguir más clientes desde Google y redes sociales.
+            </p>
+            <p class="about__paragraph">
+              Trabajo sin plantillas pesadas ni complicaciones innecesarias: cada sitio se
+              construye con código limpio para que cargue en menos de dos segundos en
+              cualquier celular, se posicione mejor en búsquedas locales y facilite el
+              contacto inmediato por WhatsApp.
+            </p>
+
+            <ul class="about__skills" aria-label="Habilidades principales">
+              <li class="about__skill">
+                <span class="about__skill-arrow" aria-hidden="true">→</span>
+                <span>Diseño web responsivo adaptado a móviles</span>
+              </li>
+              <li class="about__skill">
+                <span class="about__skill-arrow" aria-hidden="true">→</span>
+                <span>Optimización de velocidad y SEO local</span>
+              </li>
+              <li class="about__skill">
+                <span class="about__skill-arrow" aria-hidden="true">→</span>
+                <span>Integración directa con WhatsApp y reservas</span>
+              </li>
+              <li class="about__skill">
+                <span class="about__skill-arrow" aria-hidden="true">→</span>
+                <span>Código limpio, accesible y fácil de mantener</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="about__stats reveal" aria-label="Estadísticas destacadas">
+            <div class="stat-card">
+              <span class="stat-card__value">15+</span>
+              <span class="stat-card__label">Proyectos lanzados</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">100%</span>
+              <span class="stat-card__label">Clientes satisfechos</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">&lt;2s</span>
+              <span class="stat-card__label">Tiempo de carga promedio</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. PREGUNTAS FRECUENTES (FONDO CLARO SUTIL #F8FAFC)
+         =================================================================== -->
+    <section class="section section--subtle faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">// Preguntas frecuentes</span>
+          <h2 class="section__title" id="faq-title">Resuelve tus dudas antes de empezar</h2>
+          <p class="section__description">
+            Transparencia total en tiempos, pagos y propiedad de tu sitio web desde el primer día.
+          </p>
+        </header>
+
+        <div class="faq__list">
+          <div class="faq__item reveal">
+            <h3 class="faq__heading">
+              <button
+                type="button"
+                class="faq__trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+                id="faq-btn-1"
+              >
+                <span>¿Cuánto tiempo toma tener mi página web lista?</span>
+                <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <div class="faq__answer">
+                <p>
+                  Una <strong>Landing Page</strong> suele estar lista entre <strong>5 y 7 días hábiles</strong>.
+                  Una <strong>Web Empresarial</strong> toma de <strong>10 a 15 días hábiles</strong>, y una
+                  <strong>Tienda Online o Sistema a Medida</strong> entre <strong>3 y 5 semanas</strong>,
+                  dependiendo de las funcionalidades y la entrega de tu información.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal">
+            <h3 class="faq__heading">
+              <button
+                type="button"
+                class="faq__trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                id="faq-btn-2"
+              >
+                <span>¿Cuáles son las formas de pago?</span>
+                <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq__answer">
+                <p>
+                  Trabajamos con un esquema claro: <strong>50% al iniciar el proyecto</strong> para reservar tu
+                  espacio en agenda y <strong>50% al finalizar</strong>, una vez que revises y apruebes la web
+                  en línea. Acepto transferencia bancaria (BCP, Interbank, BBVA), Yape y Plin.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal">
+            <h3 class="faq__heading">
+              <button
+                type="button"
+                class="faq__trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                id="faq-btn-3"
+              >
+                <span>¿El dominio (.pe o .com) y el hosting están incluidos?</span>
+                <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="faq__answer">
+                <p>
+                  Te asesoro paso a paso para registrar el dominio y el hosting a <strong>tu propio nombre</strong>,
+                  de modo que seas el dueño absoluto de tu marca y tus accesos. Para webs estáticas o landing pages
+                  podemos usar infraestructura gratuita o de muy bajo costo (como Vercel o Cloudflare Pages).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal">
+            <h3 class="faq__heading">
+              <button
+                type="button"
+                class="faq__trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                id="faq-btn-4"
+              >
+                <span>¿Qué pasa si necesito cambios o soporte después de publicar?</span>
+                <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="faq__answer">
+                <p>
+                  Todos los proyectos incluyen <strong>30 días de soporte técnico gratuito</strong> tras el
+                  lanzamiento para ajustes menores o resolución de dudas. Además, puedes contratar planes
+                  mensuales de mantenimiento o solicitar mejoras puntuales cuando tu negocio crezca.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal">
+            <h3 class="faq__heading">
+              <button
+                type="button"
+                class="faq__trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+                id="faq-btn-5"
+              >
+                <span>¿Qué necesito tener listo para empezar?</span>
+                <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="faq__answer">
+                <p>
+                  Solo tu idea clara de lo que quieres vender o mostrar, tu logo (si ya cuentas con uno) y
+                  datos de contacto. Si aún no tienes textos o fotos listas, te ayudo a estructurar el mensaje
+                  para que tu web comunique con claridad desde el primer vistazo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CONTACTO (FONDO OSCURO #0A0A0A + BRILLO ESMERALDA)
+         =================================================================== -->
+    <section class="section section--dark contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__card reveal">
+          <span class="section__eyebrow">// Contacto</span>
+          <h2 class="contact__title" id="contact-title">¿Listo para llevar tu negocio a internet?</h2>
+          <p class="contact__subtitle">
+            Cuéntame sobre tu proyecto y te respondo hoy mismo con una propuesta clara y sin compromisos.
+          </p>
+
+          <div class="contact__actions">
+            <a
+              href="https://wa.me/51969308641?text=Hola%20Jorst%2C%20quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio."
+              class="btn btn--primary btn--large"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Escribir por WhatsApp (+51 969 308 641)
+            </a>
+
+            <a href="mailto:hola@jorst.dev" class="btn btn--ghost-dark btn--large">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              hola@jorst.dev
+            </a>
+          </div>
+
+          <div class="contact__socials" aria-label="Redes profesionales">
+            <a href="#" class="social-link" aria-label="LinkedIn de Jorst">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect width="4" height="12" x="2" y="9"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+
+            <a href="#" class="social-link" aria-label="GitHub de Jorst">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                <path d="M9 18c-4.51 2-5-2-7-2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. FOOTER COMPLETO Y LEGAL
+       ===================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Columna 1: Marca -->
+        <div class="footer__brand">
+          <a href="#inicio" class="header__logo" aria-label="Jorst — Volver al inicio">
+            J<span class="header__logo-accent">orst</span>
+          </a>
+          <p class="footer__desc">
+            Desarrollo web freelance y sistemas a medida en Lima, Perú.
+            Sitios rápidos, claros y orientados a generar clientes reales.
+          </p>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div class="footer__col">
+          <h3 class="footer__title">Navegación</h3>
+          <ul class="footer__links">
+            <li><a href="#inicio" class="footer__link">Inicio</a></li>
+            <li><a href="#servicios" class="footer__link">Servicios</a></li>
+            <li><a href="#proyectos" class="footer__link">Proyectos</a></li>
+            <li><a href="#sobre-mi" class="footer__link">Sobre mí</a></li>
+            <li><a href="#faq" class="footer__link">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Contacto -->
+        <div class="footer__col">
+          <h3 class="footer__title">Contacto</h3>
+          <ul class="footer__links">
+            <li>
+              <a
+                href="https://wa.me/51969308641?text=Hola%20Jorst%2C%20quisiera%20hacer%20una%20consulta."
+                class="footer__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: +51 969 308 641
+              </a>
+            </li>
+            <li><a href="mailto:hola@jorst.dev" class="footer__link">hola@jorst.dev</a></li>
+            <li><span class="footer__text">Lima, Perú</span></li>
+            <li class="footer__social-row">
+              <a href="#" class="footer__link">LinkedIn</a>
+              <span aria-hidden="true">·</span>
+              <a href="#" class="footer__link">GitHub</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Legal y Libro de Reclamaciones -->
+        <div class="footer__col">
+          <h3 class="footer__title">Legal</h3>
+          <ul class="footer__links">
+            <li>
+              <button type="button" class="footer__link-btn" data-modal-target="modal-privacidad">
+                Política de Privacidad
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer__link-btn" data-modal-target="modal-terminos">
+                Términos y Condiciones
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer__link-btn" data-modal-target="modal-cookies">
+                Política de Cookies
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer__link-btn footer__link-btn--complaints" data-modal-target="modal-reclamaciones">
+                📘 Libro de Reclamaciones
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Jorst. Todos los derechos reservados. Lima, Perú.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODALES LEGALES NATIVOS (<dialog>)
+       ===================================================================== -->
+  <dialog class="legal-modal" id="modal-privacidad" aria-labelledby="title-privacidad">
+    <div class="legal-modal__header">
+      <h2 class="legal-modal__title" id="title-privacidad">Política de Privacidad</h2>
+      <button type="button" class="legal-modal__close" data-modal-close aria-label="Cerrar ventana">✕</button>
+    </div>
+    <div class="legal-modal__body">
+      <p>
+        En cumplimiento de la Ley N.° 29733 (Ley de Protección de Datos Personales del Perú),
+        <strong>Jorst</strong> informa que los datos de contacto proporcionados voluntariamente vía
+        WhatsApp o correo electrónico se utilizan únicamente para responder consultas y elaborar
+        cotizaciones de desarrollo web.
+      </p>
+      <p>
+        No compartimos, vendemos ni cedemos tu información a terceros. Puedes solicitar la eliminación
+        o actualización de tus datos en cualquier momento escribiendo a <a href="mailto:hola@jorst.dev">hola@jorst.dev</a>.
+      </p>
+    </div>
+  </dialog>
+
+  <dialog class="legal-modal" id="modal-terminos" aria-labelledby="title-terminos">
+    <div class="legal-modal__header">
+      <h2 class="legal-modal__title" id="title-terminos">Términos y Condiciones</h2>
+      <button type="button" class="legal-modal__close" data-modal-close aria-label="Cerrar ventana">✕</button>
+    </div>
+    <div class="legal-modal__body">
+      <p>
+        Todo proyecto de desarrollo web se inicia previa aprobación de la propuesta técnica y abono
+        del 50% de adelanto. El 50% restante se cancela contra entrega y validación del sitio en línea.
+      </p>
+      <p>
+        Una vez cancelado el 100% del servicio, el cliente recibe la propiedad total del código fuente
+        entregado y los accesos de su dominio/hosting. Los tiempos de entrega dependen de la entrega
+        oportuna de información por parte del cliente.
+      </p>
+    </div>
+  </dialog>
+
+  <dialog class="legal-modal" id="modal-cookies" aria-labelledby="title-cookies">
+    <div class="legal-modal__header">
+      <h2 class="legal-modal__title" id="title-cookies">Política de Cookies</h2>
+      <button type="button" class="legal-modal__close" data-modal-close aria-label="Cerrar ventana">✕</button>
+    </div>
+    <div class="legal-modal__body">
+      <p>
+        Este sitio web es informativo y no utiliza cookies publicitarias ni rastreadores de terceros
+        invasivos. Únicamente pueden emplearse recursos técnicos esenciales para la correcta carga de
+        tipografías y el funcionamiento básico del navegador.
+      </p>
+    </div>
+  </dialog>
+
+  <dialog class="legal-modal" id="modal-reclamaciones" aria-labelledby="title-reclamaciones">
+    <div class="legal-modal__header">
+      <h2 class="legal-modal__title" id="title-reclamaciones">Libro de Reclamaciones Virtual</h2>
+      <button type="button" class="legal-modal__close" data-modal-close aria-label="Cerrar ventana">✕</button>
+    </div>
+    <div class="legal-modal__body">
+      <p>
+        Conforme al Código de Protección y Defensa del Consumidor (Ley N.° 29571, Perú), ponemos a tu
+        disposición nuestro canal directo para registrar cualquier queja o reclamo sobre los servicios
+        digitales contratados.
+      </p>
+      <p>
+        <strong>Canal de atención directa:</strong> Envía el detalle de tu caso (nombre completo, fecha
+        del servicio y descripción) a <a href="mailto:hola@jorst.dev">hola@jorst.dev</a> con el asunto
+        <em>"Libro de Reclamaciones"</em> o escríbenos al WhatsApp <strong>+51 969 308 641</strong>.
+        Emitiremos una respuesta formal en un plazo máximo de 15 días hábiles.
+      </p>
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
